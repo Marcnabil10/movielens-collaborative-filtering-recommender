@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local dataset files (download separately from GroupLens)
+data/*
+!data/README.md
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
