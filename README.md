@@ -96,7 +96,7 @@ Run the cells from top to bottom.
 
 ## Evaluation snapshot
 
-The saved notebook outputs include these representative results:
+The following table summarizes representative results from the notebook experiment run:
 
 | Experiment | MAE | RMSE | Test ratings without a prediction |
 |---|---:|---:|---:|
